@@ -135,6 +135,19 @@ export interface MediaKeyValueDefinition {
   purpose: number;
 }
 
+export interface DeviceKeyDefinition {
+  id: number;
+  uid: number;
+  name: string;
+  created: string;
+  last_used: string | null;
+}
+
+export interface NewDeviceKeyResult {
+  id: number;
+  key: string;
+}
+
 @Injectable({
   providedIn: 'root'
 })
@@ -578,5 +591,43 @@ export class MediaService {
     if (this.tagsInit) return;
     this.tagsInit = true;
     this.tagService.fetchTags().subscribe();
+  }
+
+  // Device Keys (Admin)
+
+  /** List all device keys. The key value is never returned. */
+  listDeviceKeys(): Observable<DeviceKeyDefinition[]> {
+    const formData = new FormData();
+    const headers = this.authService.getAuthHeader();
+    return this.http.post<{ status: string, message: string, device_keys?: DeviceKeyDefinition[] }>('/api/admin/list/device_keys', formData, { headers })
+      .pipe(
+        map(response => Utility.handleCommonResponse<DeviceKeyDefinition[]>(response, 'device_keys')),
+        catchError(Utility.handleCommonError)
+      );
+  }
+
+  /** Create a new device key. The key value is returned only once. */
+  addDeviceKey(user_id: number, name: string): Observable<NewDeviceKeyResult> {
+    const formData = new FormData();
+    formData.append("user_id", user_id.toString());
+    formData.append("name", name);
+    const headers = this.authService.getAuthHeader();
+    return this.http.post<{ status: string, message: string, key?: string, id?: number }>('/api/admin/new/device_key', formData, { headers })
+      .pipe(
+        map(response => Utility.handleCommonResponseMap<NewDeviceKeyResult>(response, data => ({ id: data['id'] as number, key: data['key'] as string }))),
+        catchError(Utility.handleCommonError)
+      );
+  }
+
+  /** Remove a device key by its ID. */
+  removeDeviceKey(key_id: number): Observable<CommonResponseInterface> {
+    const formData = new FormData();
+    formData.append("key_id", key_id.toString());
+    const headers = this.authService.getAuthHeader();
+    return this.http.post<CommonResponseInterface>('/api/admin/remove/device_key', formData, { headers })
+      .pipe(
+        map(response => Utility.handleCommonResponseSimple(response)),
+        catchError(Utility.handleCommonError)
+      );
   }
 }

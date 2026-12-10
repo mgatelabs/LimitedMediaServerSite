@@ -13,6 +13,19 @@
         }
     },
     {
+        "path": "action.add_device_key",
+        "value": "Add Device Key",
+        "langs": {
+            "de": "Geräteschlüssel hinzufügen",
+            "fr": "Ajouter une clé d'appareil",
+            "es": "Agregar clave de dispositivo",
+            "it": "Aggiungi chiave del dispositivo",
+            "ja": "デバイスキーを追加",
+            "zh-cn": "添加设备密钥",
+            "ko": "장치 키 추가"
+        }
+    },
+    {
         "path": "action.add_key",
         "value": "Add Key",
         "langs": {
@@ -327,6 +340,19 @@
             "ja": "削除 (スキップ)",
             "zh-cn": "删除 (跳过)",
             "ko": "삭제 (건너뛰기)"
+        }
+    },
+    {
+        "path": "action.device_keys",
+        "value": "Device Keys",
+        "langs": {
+            "de": "Gerätesschlüssel",
+            "fr": "Clés d'appareil",
+            "es": "Claves del dispositivo",
+            "it": "Chiavi del dispositivo",
+            "ja": "デバイスキー",
+            "zh-cn": "设备密钥",
+            "ko": "장치 키"
         }
     },
     {
@@ -1825,6 +1851,32 @@
         }
     },
     {
+        "path": "form.device_key_entry",
+        "value": "New Device Key",
+        "langs": {
+            "de": "Neuer Geräteschlüssel",
+            "fr": "Nouvelle clé d'appareil",
+            "es": "Nueva clave de dispositivo",
+            "it": "Nuova chiave del dispositivo",
+            "ja": "新しいデバイスキー",
+            "zh-cn": "新设备密钥",
+            "ko": "새 기기 키"
+        }
+    },
+    {
+        "path": "form.device_key_listing",
+        "value": "Device Keys",
+        "langs": {
+            "de": "Geräteschlüssel",
+            "fr": "Clés de périphérique",
+            "es": "Llaves del dispositivo",
+            "it": "Chiavi del dispositivo",
+            "ja": "デバイスキー",
+            "zh-cn": "设备密钥",
+            "ko": "장치 키"
+        }
+    },
+    {
         "path": "form.display_style",
         "value": "Display Style",
         "langs": {
@@ -2254,6 +2306,19 @@
         }
     },
     {
+        "path": "form.key_value_once",
+        "value": "This key value is shown only once. Copy it now and store it securely.",
+        "langs": {
+            "de": "Dieser Schlüsselwert wird nur einmal angezeigt. Kopieren Sie ihn jetzt und bewahren Sie ihn sicher auf.",
+            "fr": "Cette valeur de clé n'est affichée qu'une seule fois. Copiez-la maintenant et conservez-la en toute sécurité.",
+            "es": "Este valor de clave solo se muestra una vez. Cópielo ahora y guárdelo de forma segura.",
+            "it": "Questo valore della chiave viene visualizzato solo una volta. Copiarlo ora e conservarlo in modo sicuro.",
+            "ja": "このキー値は一度だけ表示されます。今すぐコピーして安全に保管してください。",
+            "zh-cn": "此密钥值仅显示一次。请立即复制并安全保存。",
+            "ko": "이 키 값은 한 번만 표시됩니다. 지금 복사하여 안전하게 저장하세요."
+        }
+    },
+    {
         "path": "form.last_date",
         "value": "Last Date",
         "langs": {
@@ -2264,6 +2329,19 @@
             "ja": "最終日",
             "zh-cn": "更新日期",
             "ko": "최종 날짜"
+        }
+    },
+    {
+        "path": "form.last_used",
+        "value": "Last Used",
+        "langs": {
+            "de": "Zuletzt verwendet",
+            "fr": "Dernière utilisation",
+            "es": "Último uso",
+            "it": "Ultimo utilizzo",
+            "ja": "最終利用",
+            "zh-cn": "上次使用",
+            "ko": "마지막 사용"
         }
     },
     {
@@ -4126,6 +4204,19 @@
         }
     },
     {
+        "path": "menu_manage.device_key_listing",
+        "value": "Device Keys",
+        "langs": {
+            "de": "Geräteschlüssel",
+            "fr": "Clés de périphérique",
+            "es": "Claves del dispositivo",
+            "it": "Chiavi del dispositivo",
+            "ja": "デバイススキー",
+            "zh-cn": "设备密钥",
+            "ko": "장치 키"
+        }
+    },
+    {
         "path": "menu_manage.group_listing",
         "value": "Group Listing",
         "langs": {
@@ -4422,6 +4513,19 @@
             "ja": "この本を削除してもよろしいですか？",
             "zh-cn": "您确定要删除这本书吗？",
             "ko": "정말로 이 책을 삭제하시겠습니까?"
+        }
+    },
+    {
+        "path": "msgs.are_sure_delete_device_key",
+        "value": "Are you sure you want to delete the device key '{{name}}'?",
+        "langs": {
+            "de": "Sind Sie sicher, dass Sie den Geräteschlüssel '{{name}}' löschen möchten?",
+            "fr": "Êtes-vous sûr de vouloir supprimer la clé d'appareil '{{name}}' ?",
+            "es": "¿Está seguro de que desea eliminar la clave del dispositivo '{{name}}'?",
+            "it": "Sei sicuro di voler eliminare la chiave del dispositivo '{{name}}'?",
+            "ja": "デバイスキー '{{name}}' を削除してもよろしいですか？",
+            "zh-cn": "确定要删除设备密钥“{{name}}”吗？",
+            "ko": "장치 키 '{{name}}'(을)를 삭제하시겠습니까?"
         }
     },
     {
@@ -9365,5 +9469,10 @@
             "zh-cn": "最近的媒体",
             "ko": "최근 미디어"
         }
+    },
+    {
+        "path": "widget.session_remaining",
+        "value": "",
+        "langs": {}
     }
 ]

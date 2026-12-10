@@ -1,6 +1,7 @@
 {
     "action": {
         "activate": "Activate",
+        "add_device_key": "Add Device Key",
         "add_key": "Add Key",
         "add_note": "Add Note",
         "add_worker": "",
@@ -26,6 +27,7 @@
         "delete_file": "Delete File",
         "delete_selected": "Delete Selected",
         "delete_skip": "Delete (Skip)",
+        "device_keys": "Device Keys",
         "dismiss": "Dismiss",
         "download": "Download",
         "download_selected": "Download Selected",
@@ -147,6 +149,8 @@
         "delete_selected": "Delete Selected",
         "description": "Description",
         "details": "Details",
+        "device_key_entry": "New Device Key",
+        "device_key_listing": "Device Keys",
         "display_style": "Display Style",
         "done_book": "[DONE]",
         "drop_or_paste": "Click, drag & drop, or paste an image",
@@ -180,7 +184,9 @@
         "info_url": "Info URL",
         "initilization": "Initilization",
         "key": "Key",
+        "key_value_once": "This key value is shown only once. Copy it now and store it securely.",
         "last_date": "Last Date",
+        "last_used": "Last Used",
         "location": "Location",
         "login": "Login",
         "login_pin": "Login with Pin",
@@ -332,6 +338,7 @@
     },
     "menu_manage": {
         "change_password": "Change Password",
+        "device_key_listing": "Device Keys",
         "group_listing": "Group Listing",
         "manage_hard_sessions": "Manage Hard Sessions",
         "property_listing": "Property Listing",
@@ -361,6 +368,7 @@
         "action_failed": "Action Failed: The operation could not be completed.",
         "action_failed_missing": "Action Failed: The requested item could not be found.",
         "are_sure_delete_book": "Are you sure you want to delete this book?",
+        "are_sure_delete_device_key": "Are you sure you want to delete the device key '{{name}}'?",
         "are_sure_delete_file": "Are you sure you want to delete {{name}} file?",
         "are_sure_delete_files": "Are you sure you want to delete {{count}} files?",
         "are_sure_delete_group": "Are you sure you want to remove the selected group?",
@@ -1215,9 +1223,6 @@
         "links": "Links",
         "recent_books": "Recent Books",
         "recent_media": "Recent Media",
-        "session": "Session",
-        "session_remaining": "Time remaining",
-        "session_renew": "Renew Session",
-        "session_renewing": "Renewing..."
+        "session_remaining": ""
     }
 }

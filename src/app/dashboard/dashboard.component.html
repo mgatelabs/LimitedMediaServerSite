@@ -45,21 +45,9 @@
             <span>{{ t('widget.links') }}</span>
         </button>
     }
-    @if (authenticated) {
-        <button mat-menu-item (click)="$event.stopPropagation(); visibility.session = !visibility.session; saveVisibility()">
-            <mat-icon>{{ visibility.session ? 'visibility' : 'visibility_off' }}</mat-icon>
-            <span>{{ t('widget.session') }}</span>
-        </button>
-    }
 </mat-menu>
 
 <div class="widgets">
-    @if (authenticated && visibility.session) {
-        <div class="banner-row">
-            <app-session-widget></app-session-widget>
-        </div>
-    }
-
     <mat-grid-list [cols]="numberOfColumns" rowHeight="600px" [gutterSize]="'10px'">
 
         @if (authenticated && showBooks && visibility.books) {

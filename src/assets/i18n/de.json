@@ -1,6 +1,7 @@
 {
     "action": {
         "activate": "Aktivieren",
+        "add_device_key": "Geräteschlüssel hinzufügen",
         "add_key": "Schlüssel hinzufügen",
         "add_note": "Notiz hinzufügen",
         "add_worker": "",
@@ -26,6 +27,7 @@
         "delete_file": "Datei löschen",
         "delete_selected": "Widersprich ausgewählte Elemente",
         "delete_skip": "Löschen (Überspringen)",
+        "device_keys": "Gerätesschlüssel",
         "dismiss": "Entfernen",
         "download": "Herunterladen",
         "download_selected": "Herunterladen ausgewählte",
@@ -147,6 +149,8 @@
         "delete_selected": "Löschen Sie ausgewählte",
         "description": "Beschreibung",
         "details": "Details",
+        "device_key_entry": "Neuer Geräteschlüssel",
+        "device_key_listing": "Geräteschlüssel",
         "display_style": "Ausstellungsstil",
         "done_book": "\\Gew\"n\"",
         "drop_or_paste": "Klicken, ziehen und ablegen oder ein Bild einfügen",
@@ -180,7 +184,9 @@
         "info_url": "Informationsurl",
         "initilization": "Initialisierung",
         "key": "Schlüssel",
+        "key_value_once": "Dieser Schlüsselwert wird nur einmal angezeigt. Kopieren Sie ihn jetzt und bewahren Sie ihn sicher auf.",
         "last_date": "Letzte Date",
+        "last_used": "Zuletzt verwendet",
         "location": "Ort",
         "login": "Anmelden",
         "login_pin": "Anmelden mit Pin",
@@ -332,6 +338,7 @@
     },
     "menu_manage": {
         "change_password": "Ändern des Passworts",
+        "device_key_listing": "Geräteschlüssel",
         "group_listing": "Gruppenauflistung",
         "manage_hard_sessions": "Verwalten Sie harte Sitzungen",
         "property_listing": "Eigenschaftsverzeichnis",
@@ -361,6 +368,7 @@
         "action_failed": "Die Operation konnte nicht abgeschlossen werden.",
         "action_failed_missing": "Die angeforderte Zeichen konnte nicht gefunden werden.",
         "are_sure_delete_book": "Sind Sie sicher, dass Sie diese Buchnummer löschen wollen?",
+        "are_sure_delete_device_key": "Sind Sie sicher, dass Sie den Geräteschlüssel '{{name}}' löschen möchten?",
         "are_sure_delete_file": "Sind Sie sicher, dass Sie das Datei {{name}} löschen möchten?",
         "are_sure_delete_files": "Sind Sie sicher, dass Sie {{count}} Dateien löschen wollen?",
         "are_sure_delete_group": "Sind Sie sicher, dass Sie die ausgewählte Gruppe löschen möchten?",
@@ -1215,9 +1223,6 @@
         "links": "Links",
         "recent_books": "Aktuelle Bücher",
         "recent_media": "Aktuelle Medien",
-        "session": "Sitzung",
-        "session_remaining": "Verbleibende Zeit",
-        "session_renew": "Sitzung erneuern",
-        "session_renewing": "Wird erneuert..."
+        "session_remaining": ""
     }
 }

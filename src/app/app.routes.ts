@@ -37,6 +37,8 @@ import { MediaFolderTagListingComponent } from './media-folder-tag-listing/media
 import { MediaFolderTagEntryComponent } from './media-folder-tag-entry/media-folder-tag-entry.component';
 import { MediaKeyListingComponent } from './media-key-listing/media-key-listing.component';
 import { MediaKeyEntryComponent } from './media-key-entry/media-key-entry.component';
+import { DeviceKeyListingComponent } from './device-key-listing/device-key-listing.component';
+import { DeviceKeyEntryComponent } from './device-key-entry/device-key-entry.component';
 
 
 export const routes: Routes = [
@@ -105,5 +107,8 @@ export const routes: Routes = [
     { path: 'a-groups', component: GroupListingComponent, canActivate: [AuthGuard, AdminGuard] },
     { path: 'a-group/new', component: GroupEntryComponent, canActivate: [AuthGuard, AdminGuard] },
     { path: 'a-group/edit/:group_id', component: GroupEntryComponent, canActivate: [AuthGuard, AdminGuard] },
+    // Device Key Management
+    { path: 'a-device-keys', component: DeviceKeyListingComponent, canActivate: [AuthGuard, AdminGuard] },
+    { path: 'a-device-key/new', component: DeviceKeyEntryComponent, canActivate: [AuthGuard, AdminGuard] },
     { path: '**', redirectTo: '' },
 ];

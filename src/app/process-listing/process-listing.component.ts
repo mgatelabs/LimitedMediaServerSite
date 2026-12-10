@@ -241,6 +241,11 @@ export class ProcessListingComponent implements OnInit, OnDestroy {
     this.refresh();
   }
 
+  hardRefresh() {
+    // One-time hard refresh, does not change the refresh mode
+    this.refreshList(true, "HARD");
+  }
+
   planRefreshStrobe() {
     setTimeout(() => {
       if (this.cancelTimerBtn && this.cancelTimerBtn.nativeElement) {

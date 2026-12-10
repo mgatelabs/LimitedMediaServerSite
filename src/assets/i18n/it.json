@@ -1,6 +1,7 @@
 {
     "action": {
         "activate": "Attiva",
+        "add_device_key": "Aggiungi chiave del dispositivo",
         "add_key": "Aggiungi chiave",
         "add_note": "Aggiungi Nota",
         "add_worker": "",
@@ -26,6 +27,7 @@
         "delete_file": "Elimina file",
         "delete_selected": "Elimina selezionati",
         "delete_skip": "Elimina (Salta)",
+        "device_keys": "Chiavi del dispositivo",
         "dismiss": "Ignora",
         "download": "Scarica",
         "download_selected": "Scarica selezionati",
@@ -147,6 +149,8 @@
         "delete_selected": "Elimina selezionati",
         "description": "Descrizione",
         "details": "Dettagli",
+        "device_key_entry": "Nuova chiave del dispositivo",
+        "device_key_listing": "Chiavi del dispositivo",
         "display_style": "Stile di visualizzazione",
         "done_book": "[FATTO]",
         "drop_or_paste": "Fai clic, trascina e rilascia o incolla un'immagine",
@@ -180,7 +184,9 @@
         "info_url": "URL delle informazioni",
         "initilization": "Inizializzazione",
         "key": "Chiave",
+        "key_value_once": "Questo valore della chiave viene visualizzato solo una volta. Copiarlo ora e conservarlo in modo sicuro.",
         "last_date": "Ultima data",
+        "last_used": "Ultimo utilizzo",
         "location": "Posizione",
         "login": "Accedi",
         "login_pin": "Accedi con PIN",
@@ -332,6 +338,7 @@
     },
     "menu_manage": {
         "change_password": "Cambia password",
+        "device_key_listing": "Chiavi del dispositivo",
         "group_listing": "Elenco del gruppo",
         "manage_hard_sessions": "Gestisci sessioni intense",
         "property_listing": "Elenco delle Proprietà",
@@ -361,6 +368,7 @@
         "action_failed": "Azione non riuscita: l'operazione non è stata completata.",
         "action_failed_missing": "Azione non riuscita: l'elemento richiesto non è stato trovato.",
         "are_sure_delete_book": "Sei sicuro di voler eliminare questo libro?",
+        "are_sure_delete_device_key": "Sei sicuro di voler eliminare la chiave del dispositivo '{{name}}'?",
         "are_sure_delete_file": "Sei sicuro di voler eliminare il file {{name}}?",
         "are_sure_delete_files": "Sei sicuro di voler eliminare {{count}} file?",
         "are_sure_delete_group": "Sei sicuro di voler rimuovere il gruppo selezionato?",
@@ -1215,9 +1223,6 @@
         "links": "Link",
         "recent_books": "Libri recenti",
         "recent_media": "Media recenti",
-        "session": "Sessione",
-        "session_remaining": "Tempo rimanente",
-        "session_renew": "Rinnova sessione",
-        "session_renewing": "Aggiornamento..."
+        "session_remaining": ""
     }
 }

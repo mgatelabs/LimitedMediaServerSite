@@ -1,6 +1,7 @@
 {
     "action": {
         "activate": "Activer",
+        "add_device_key": "Ajouter une clé d'appareil",
         "add_key": "Ajouter une clé",
         "add_note": "Ajouter une note",
         "add_worker": "",
@@ -26,6 +27,7 @@
         "delete_file": "Supprimer fichier",
         "delete_selected": "Supprimer sélectionné",
         "delete_skip": "Supprimer (Passer)",
+        "device_keys": "Clés d'appareil",
         "dismiss": "Éliminer",
         "download": "Téléchargement",
         "download_selected": "Télécharger sélectionné",
@@ -147,6 +149,8 @@
         "delete_selected": "Supprimer sélectionné",
         "description": "Description",
         "details": "Détails",
+        "device_key_entry": "Nouvelle clé d'appareil",
+        "device_key_listing": "Clés de périphérique",
         "display_style": "Style de présentation",
         "done_book": "FERT",
         "drop_or_paste": "Cliquez, glissez-déposez ou collez une image",
@@ -180,7 +184,9 @@
         "info_url": "URL d'information",
         "initilization": "initialisation",
         "key": "Clé",
+        "key_value_once": "Cette valeur de clé n'est affichée qu'une seule fois. Copiez-la maintenant et conservez-la en toute sécurité.",
         "last_date": "Dernière date",
+        "last_used": "Dernière utilisation",
         "location": "emplacement",
         "login": "Accès",
         "login_pin": "Inscription avec Pin",
@@ -332,6 +338,7 @@
     },
     "menu_manage": {
         "change_password": "Changer mot de passe",
+        "device_key_listing": "Clés de périphérique",
         "group_listing": "Liste de groupe",
         "manage_hard_sessions": "Séances difficiles de gestion",
         "property_listing": "Liste de propriété",
@@ -361,6 +368,7 @@
         "action_failed": "L'opération n'a pas pu être effectuée.",
         "action_failed_missing": "L'opération échouée : l'élément demandé ne peut pas être trouvé.",
         "are_sure_delete_book": "Voulez-vous vous sûr de vouloir supprimer ce livre?",
+        "are_sure_delete_device_key": "Êtes-vous sûr de vouloir supprimer la clé d'appareil '{{name}}' ?",
         "are_sure_delete_file": "Voulez-vous vraiment supprimer le fichier {{name}}?",
         "are_sure_delete_files": "Voulez-vous vraiment supprimer [count] fichiers?",
         "are_sure_delete_group": "Êtes-vous sûr que vous voulez supprimer le groupe sélectionné?",
@@ -1215,9 +1223,6 @@
         "links": "Liens",
         "recent_books": "Livres récents",
         "recent_media": "Médias récents",
-        "session": "Session",
-        "session_remaining": "Temps restant",
-        "session_renew": "Renouveler la session",
-        "session_renewing": "Renouvellement..."
+        "session_remaining": ""
     }
 }

@@ -1,0 +1,72 @@
+<ng-container *transloco="let t">
+  <mat-toolbar color="accent">
+    <mat-toolbar-row>
+      <span [routerLink]="['/a-device-keys']" style="cursor: pointer;">{{ t('form.device_key_listing') }}</span>
+      /
+      <span style="font-weight: bold;">{{ t('action.add_device_key') }}</span>
+    </mat-toolbar-row>
+  </mat-toolbar>
+
+  @if (!createdKey) {
+    @if (isLoading) {
+    <div class="content">
+      <app-loading-spinner></app-loading-spinner>
+    </div>
+    } @else {
+    <div class="content">
+      <div class="form-container">
+        <mat-card class="form-card">
+          <mat-card-content>
+
+            <mat-form-field class="full-width">
+              <mat-label>{{ t('form.username') }}</mat-label>
+              <mat-select [(ngModel)]="userId" [disabled]="isSaving">
+                @for (user of users; track user.id) {
+                  <mat-option [value]="user.id">{{ user.username }} ({{ t('form.id') }}: {{ user.id }})</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+
+            <mat-form-field class="full-width">
+              <mat-label>{{ t('form.name') }}</mat-label>
+              <input matInput type="text" [(ngModel)]="name" [disabled]="isSaving">
+            </mat-form-field>
+
+          </mat-card-content>
+        </mat-card>
+      </div>
+    </div>
+
+    <mat-toolbar>
+      <span class="toolbar-spacer"></span>
+      <button mat-button [disabled]="isSaving" (click)="goToList()">{{ t('action.cancel') }}</button>
+      <button mat-flat-button color="primary" [disabled]="!canSave || isSaving" (click)="save()">
+        {{ t('action.create') }}
+      </button>
+    </mat-toolbar>
+    }
+
+  } @else {
+  <div class="content">
+    <div class="form-container">
+      <mat-card class="form-card">
+        <mat-card-content>
+          <p class="key-warning">{{ t('form.key_value_once') }}</p>
+          <mat-form-field class="full-width">
+            <mat-label>{{ t('form.key') }}</mat-label>
+            <input matInput [value]="createdKey.key" readonly>
+            <button matSuffix mat-icon-button (click)="copyKey()" title="{{ t('action.copy_logs') }}">
+              <mat-icon>content_copy</mat-icon>
+            </button>
+          </mat-form-field>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </div>
+
+  <mat-toolbar>
+    <span class="toolbar-spacer"></span>
+    <button mat-flat-button color="primary" (click)="goToList()">{{ t('action.close') }}</button>
+  </mat-toolbar>
+  }
+</ng-container>

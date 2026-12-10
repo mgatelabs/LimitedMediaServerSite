@@ -1,6 +1,30 @@
-# Changes — 2026.11.22
+# Changes
 
 Developer changelog for the current set of changes. See [`release.md`](release.md) for the user-facing release notes.
+
+## 2026.12.09
+
+### Device key management (admin)
+
+- New `device-key-listing` component — lists all device keys (name, user, created, last used). The key value itself is never returned by the listing API.
+- New `device-key-entry` component — creates a device key for a chosen user. The generated key value is shown **only once** on creation, with a copy-to-clipboard button and a "store it securely" warning.
+- New routes `a-device-keys` and `a-device-key/new`, guarded by `AuthGuard` + `AdminGuard`; new "Device Keys" entry in the main menu's Management section.
+- `media.service.ts`: new `DeviceKeyDefinition` / `NewDeviceKeyResult` interfaces and three API methods — `listDeviceKeys` (`/api/admin/list/device_keys`), `addDeviceKey` (`/api/admin/new/device_key`), `removeDeviceKey` (`/api/admin/remove/device_key`).
+
+### Dashboard
+
+- The **session widget has been removed from the dashboard**: the `visibility.session` option, the banner row, and the `SessionWidgetComponent` import are all gone. Note: the `session-widget` component files still exist in the tree but are no longer referenced anywhere.
+- The `widget.session`, `widget.session_renew` and `widget.session_renewing` i18n keys were removed (an empty `widget.session_remaining` stub remains in `en.json`).
+
+### Process listing
+
+- New dedicated **hard-refresh button** in the toolbar (visible when the user can manage). It performs a one-off `HARD` refresh without changing the persistent refresh mode; the "Hard clean" option was removed from the refresh-mode split button menu.
+
+### i18n
+
+- New keys for device keys across all locales (`en`, `de`, `es`, `fr`, `it`, `ja`, `ko`, `zh-cn`, regenerated `spooky`): `action.add_device_key`, `action.device_keys`, `form.device_key_entry`, `form.device_key_listing`, `form.key_value_once`, `form.last_used`, `menu_manage.device_key_listing`, `msgs.are_sure_delete_device_key`.
+
+## 2026.11.22
 
 ## New Angular components (standalone)
 

@@ -197,6 +197,11 @@
                         <span>{{ t('menu_manage.group_listing') }}</span>
                     </button>
 
+                    <button mat-menu-item [routerLink]="['/a-device-keys']">
+                        <mat-icon>devices</mat-icon>
+                        <span>{{ t('menu_manage.device_key_listing') }}</span>
+                    </button>
+
                     <button mat-menu-item [routerLink]="['/a-properties']">
                         <mat-icon>settings</mat-icon>
                         <span>{{ t('menu_manage.property_listing') }}</span>

@@ -1,6 +1,7 @@
 {
     "action": {
         "activate": "有効化",
+        "add_device_key": "デバイスキーを追加",
         "add_key": "キーを追加",
         "add_note": "ノート追加",
         "add_worker": "",
@@ -26,6 +27,7 @@
         "delete_file": "ファイル削除",
         "delete_selected": "選択したものを削除",
         "delete_skip": "削除 (スキップ)",
+        "device_keys": "デバイスキー",
         "dismiss": "閉じる",
         "download": "DL",
         "download_selected": "選択したものをダウンロード",
@@ -147,6 +149,8 @@
         "delete_selected": "選択項目を削除",
         "description": "説明",
         "details": "詳細",
+        "device_key_entry": "新しいデバイスキー",
+        "device_key_listing": "デバイスキー",
         "display_style": "表示スタイル",
         "done_book": "[完了]",
         "drop_or_paste": "画像をクリック、ドラッグ＆ドロップ、または貼り付け",
@@ -180,7 +184,9 @@
         "info_url": "情報URL",
         "initilization": "初期化",
         "key": "キー",
+        "key_value_once": "このキー値は一度だけ表示されます。今すぐコピーして安全に保管してください。",
         "last_date": "最終日",
+        "last_used": "最終利用",
         "location": "場所",
         "login": "ログイン",
         "login_pin": "PINでログイン",
@@ -332,6 +338,7 @@
     },
     "menu_manage": {
         "change_password": "パスワード変更",
+        "device_key_listing": "デバイススキー",
         "group_listing": "グループ一覧",
         "manage_hard_sessions": "ハードセッションの管理",
         "property_listing": "プロパティ一覧",
@@ -361,6 +368,7 @@
         "action_failed": "操作に失敗しました：処理を完了できませんでした。",
         "action_failed_missing": "操作に失敗しました：リクエストされたアイテムが見つかりません。",
         "are_sure_delete_book": "この本を削除してもよろしいですか？",
+        "are_sure_delete_device_key": "デバイスキー '{{name}}' を削除してもよろしいですか？",
         "are_sure_delete_file": "{{name}} ファイルを削除してもよろしいですか？",
         "are_sure_delete_files": "{{count}}件のファイルを削除してもよろしいですか？",
         "are_sure_delete_group": "選択したグループを削除してもよろしいですか？",
@@ -1215,9 +1223,6 @@
         "links": "リンク",
         "recent_books": "最近の本",
         "recent_media": "最近のメディア",
-        "session": "セッション",
-        "session_remaining": "残り時間",
-        "session_renew": "セッションを更新",
-        "session_renewing": "更新中..."
+        "session_remaining": ""
     }
 }

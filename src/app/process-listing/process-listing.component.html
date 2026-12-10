@@ -33,6 +33,12 @@
             </button>
             }
 
+            @if (canManage) {
+            <button mat-icon-button (click)="hardRefresh()" title="{{ t('action.hard_clean') }}">
+                <mat-icon>backspace</mat-icon>
+            </button>
+            }
+
             <div class="split-btn">
                 <button mat-icon-button (click)="refresh()" title="{{ t('action.refresh') }}">
                     <mat-icon>autorenew</mat-icon>
@@ -50,12 +56,6 @@
                     title="{{ t('action.just_refresh') }}" (click)="setRefreeshMode('NONE')">
                     <mat-icon color="warn">download</mat-icon>
                     <span>{{ t('action.just_refresh') }}</span>
-                </button>
-
-                <button mat-menu-item [disabled]="refresh_mode == 'HARD'" aria-label="Hard clean on refresh"
-                    title="{{ t('action.hard_clean') }}" (click)="setRefreeshMode('HARD')">
-                    <mat-icon color="warn">clear_all</mat-icon>
-                    <span>{{ t('action.hard_clean') }}</span>
                 </button>
 
                 <button mat-menu-item [disabled]="refresh_mode == 'SOFT'" aria-label="Soft clean on refresh"

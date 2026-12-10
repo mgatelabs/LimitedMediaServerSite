@@ -1,6 +1,7 @@
 {
     "action": {
         "activate": "激活",
+        "add_device_key": "添加设备密钥",
         "add_key": "添加密钥",
         "add_note": "添加备注",
         "add_worker": "",
@@ -26,6 +27,7 @@
         "delete_file": "删除文件",
         "delete_selected": "删除所选",
         "delete_skip": "删除 (跳过)",
+        "device_keys": "设备密钥",
         "dismiss": "关闭",
         "download": "下载",
         "download_selected": "下载已选",
@@ -147,6 +149,8 @@
         "delete_selected": "删除所选",
         "description": "简介",
         "details": "详情",
+        "device_key_entry": "新设备密钥",
+        "device_key_listing": "设备密钥",
         "display_style": "显示样式",
         "done_book": "[完成]",
         "drop_or_paste": "点击、拖放或粘贴图片",
@@ -180,7 +184,9 @@
         "info_url": "详情链接",
         "initilization": "初始化",
         "key": "关键",
+        "key_value_once": "此密钥值仅显示一次。请立即复制并安全保存。",
         "last_date": "更新日期",
+        "last_used": "上次使用",
         "location": "地点",
         "login": "登录",
         "login_pin": "PIN码登录",
@@ -332,6 +338,7 @@
     },
     "menu_manage": {
         "change_password": "修改密码",
+        "device_key_listing": "设备密钥",
         "group_listing": "群组列表",
         "manage_hard_sessions": "管理限制级会话",
         "property_listing": "房源列表",
@@ -361,6 +368,7 @@
         "action_failed": "操作失败：无法完成该操作。",
         "action_failed_missing": "操作失败：找不到请求的项目。",
         "are_sure_delete_book": "您确定要删除这本书吗？",
+        "are_sure_delete_device_key": "确定要删除设备密钥“{{name}}”吗？",
         "are_sure_delete_file": "确定要删除 {{name}} 文件吗？",
         "are_sure_delete_files": "确定要删除 {{count}} 个文件吗？",
         "are_sure_delete_group": "确定要删除所选组吗？",
@@ -1215,9 +1223,6 @@
         "links": "链接",
         "recent_books": "最近的书",
         "recent_media": "最近的媒体",
-        "session": "会话",
-        "session_remaining": "剩余时间",
-        "session_renew": "续约会话",
-        "session_renewing": "续约中..."
+        "session_remaining": ""
     }
 }

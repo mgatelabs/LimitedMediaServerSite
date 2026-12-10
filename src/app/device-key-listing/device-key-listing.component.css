@@ -1,0 +1,25 @@
+:host {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.example-spacer {
+    flex: 1 1 auto;
+}
+
+.main_content {
+    padding: 16px;
+    overflow-y: auto;
+    flex: 1 1 auto;
+}
+
+.list-card {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.key-item {
+    cursor: default;
+}
