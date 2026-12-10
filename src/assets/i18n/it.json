@@ -1223,6 +1223,8 @@
         "links": "Link",
         "recent_books": "Libri recenti",
         "recent_media": "Media recenti",
-        "session_remaining": ""
+        "session": "",
+        "session_remaining": "Sessioni rimanenti",
+        "session_renew": "Rinnova sessione"
     }
 }

@@ -9471,8 +9471,34 @@
         }
     },
     {
-        "path": "widget.session_remaining",
+        "path": "widget.session",
         "value": "",
         "langs": {}
+    },
+    {
+        "path": "widget.session_remaining",
+        "value": "Session Remaining",
+        "langs": {
+            "de": "Verbleibende Session",
+            "fr": "Sessions restantes",
+            "es": "Sesiones restantes",
+            "it": "Sessioni rimanenti",
+            "ja": "残りセッション",
+            "zh-cn": "剩余会话",
+            "ko": "남은 세션"
+        }
+    },
+    {
+        "path": "widget.session_renew",
+        "value": "Renew Session",
+        "langs": {
+            "de": "Sitzung verlängern",
+            "fr": "Renouveler la session",
+            "es": "Renovar sesión",
+            "it": "Rinnova sessione",
+            "ja": "セッションを更新",
+            "zh-cn": "续期会话",
+            "ko": "세션 갱신"
+        }
     }
 ]

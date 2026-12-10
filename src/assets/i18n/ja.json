@@ -1223,6 +1223,8 @@
         "links": "リンク",
         "recent_books": "最近の本",
         "recent_media": "最近のメディア",
-        "session_remaining": ""
+        "session": "",
+        "session_remaining": "残りセッション",
+        "session_renew": "セッションを更新"
     }
 }

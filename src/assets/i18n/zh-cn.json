@@ -1223,6 +1223,8 @@
         "links": "链接",
         "recent_books": "最近的书",
         "recent_media": "最近的媒体",
-        "session_remaining": ""
+        "session": "",
+        "session_remaining": "剩余会话",
+        "session_renew": "续期会话"
     }
 }

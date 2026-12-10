@@ -1223,6 +1223,8 @@
         "links": "링크",
         "recent_books": "최근 책",
         "recent_media": "최근 미디어",
-        "session_remaining": ""
+        "session": "",
+        "session_remaining": "남은 세션",
+        "session_renew": "세션 갱신"
     }
 }
