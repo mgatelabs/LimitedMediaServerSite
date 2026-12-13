@@ -1,11 +1,16 @@
 # Limited Media Server (Site) — Release Notes
 
+## 2026.12.12
+
+1. **Session widget restored** — the session widget (time remaining + Renew Session) is back on the dashboard. Its removal in the previous build was an unintended bad merge.
+2. **More project links** — the Links widget now also includes the **LMS MCP Server** and the **LMS Python Client API** repositories.
+
 ## 2026.12.09
 
 1. **Device Key Management** (admin) — a new section in the Management menu lets admins create, list and remove device keys. A device key is tied to a user and tracks when it was created and last used.
 2. **Keys shown only once** — when you create a device key, its value is displayed one time with a copy button. Copy it immediately and store it securely — it cannot be retrieved again.
 3. **Quick hard refresh for processes** — the process listing now has a dedicated hard-refresh button that does a one-time deep clean of the task list without changing your saved refresh mode.
-4. **Dashboard cleanup** — the session widget has been removed from the dashboard. (This is a mistake, bad merge)
+4. ~~**Dashboard cleanup** — the session widget has been removed from the dashboard.~~ (This was a bad merge; the session widget was restored in 2026.12.12.)
 
 > Note: device key management requires the matching **Limited Media Server** version to be running.
 

@@ -2,6 +2,24 @@
 
 Developer changelog for the current set of changes. See [`release.md`](release.md) for the user-facing release notes.
 
+## 2026.12.12
+
+### Dashboard (revert)
+
+- Reverted the 2026.12.09 dashboard cleanup, which was a bad merge: the **session widget is back** on the dashboard. Restored:
+  - the `app-session-widget` banner row above the widget grid (shown when authenticated and enabled),
+  - the `visibility.session` dashboard option (widget visibility menu + `hiddenCount`),
+  - the `SessionWidgetComponent` import,
+  - the `.banner-row` CSS rule,
+  - the i18n keys `widget.session`, `widget.session_remaining` ("Session Remaining") and `widget.session_renew` ("Renew Session") across all locales.
+  - Note: `widget.session_renewing` was not part of the restore.
+
+### Link widget
+
+- Added two new entries to the dashboard Links widget:
+  - **GitHub - LMS MCP Server** — `https://github.com/mgatelabs/LimitedMediaServerMcp`
+  - **GitHub - LMS Python Client API** — `https://github.com/mgatelabs/LimitedMediaServerClient`
+
 ## 2026.12.09
 
 ### Device key management (admin)
@@ -13,8 +31,8 @@ Developer changelog for the current set of changes. See [`release.md`](release.m
 
 ### Dashboard
 
-- The **session widget has been removed from the dashboard**: the `visibility.session` option, the banner row, and the `SessionWidgetComponent` import are all gone. Note: the `session-widget` component files still exist in the tree but are no longer referenced anywhere.
-- The `widget.session`, `widget.session_renew` and `widget.session_renewing` i18n keys were removed (an empty `widget.session_remaining` stub remains in `en.json`).
+- ~~The **session widget has been removed from the dashboard**~~ — **REVERTED in 2026.12.12** (the removal was a bad merge).
+- ~~The `widget.session`, `widget.session_renew` and `widget.session_renewing` i18n keys were removed~~ — restored in 2026.12.12 (except `session_renewing`).
 
 ### Process listing
 

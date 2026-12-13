@@ -38,6 +38,16 @@ export class LinkWidgetComponent {
       icon: 'code'
     },
     {
+      title: 'GitHub - LMS MCP Server 🔌',
+      url: 'https://github.com/mgatelabs/LimitedMediaServerMcp',
+      icon: 'code'
+    },
+    {
+      title: 'GitHub - LMS Python Client API 🐍',
+      url: 'https://github.com/mgatelabs/LimitedMediaServerClient',
+      icon: 'code'
+    },
+    {
       title: 'Firefox Extension - Limited Media Tracker 🔍',
       url: 'https://addons.mozilla.org/en-US/firefox/addon/limited-media-tracker/',
       icon: 'extension'
