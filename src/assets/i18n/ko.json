@@ -97,7 +97,9 @@
         "upload_camera": "카메라에서 업로드",
         "upload_file": "파일 업로드",
         "view": "보기",
-        "view_details": "상세 정보 보기"
+        "view_details": "상세 정보 보기",
+        "view_folder": "폴더 보기",
+        "view_volume": "권 보기"
     },
     "app": {
         "title": "제한된 미디어 서버"

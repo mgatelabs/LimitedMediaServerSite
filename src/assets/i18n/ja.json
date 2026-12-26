@@ -97,7 +97,9 @@
         "upload_camera": "カメラからアップロード",
         "upload_file": "ファイルをアップロード",
         "view": "表示",
-        "view_details": "詳細を見る"
+        "view_details": "詳細を見る",
+        "view_folder": "フォルダを開く",
+        "view_volume": "巻を表示"
     },
     "app": {
         "title": "限定メディアサーバー"

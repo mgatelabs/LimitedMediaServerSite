@@ -1253,6 +1253,19 @@
         }
     },
     {
+        "path": "action.view_volume",
+        "value": "View Volume",
+        "langs": {
+            "de": "Bände anzeigen",
+            "fr": "Voir les tomes",
+            "es": "Ver volúmenes",
+            "it": "Visualizza volumi",
+            "ja": "巻を表示",
+            "zh-cn": "查看卷册",
+            "ko": "권 보기"
+        }
+    },
+    {
         "path": "action.view_details",
         "value": "View Details",
         "langs": {
@@ -1263,6 +1276,19 @@
             "ja": "詳細を見る",
             "zh-cn": "查看详情",
             "ko": "상세 정보 보기"
+        }
+    },
+    {
+        "path": "action.view_folder",
+        "value": "View Folder",
+        "langs": {
+            "de": "Ordner anzeigen",
+            "fr": "Voir le dossier",
+            "es": "Ver carpeta",
+            "it": "Visualizza cartella",
+            "ja": "フォルダを開く",
+            "zh-cn": "查看文件夹",
+            "ko": "폴더 보기"
         }
     },
     {

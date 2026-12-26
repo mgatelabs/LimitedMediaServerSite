@@ -2,6 +2,14 @@
 
 Developer changelog for the current set of changes. See [`release.md`](release.md) for the user-facing release notes.
 
+## 2026.12.26
+
+### Process listing (task action buttons)
+
+- The per-task action buttons (**View Folder**, **View Volume**, **Purge**) are now always rendered instead of conditionally hidden. When the action isn't available (no `folder_id`/`book_id`, or the task isn't `finished`/`waiting`), the button is shown but **disabled**.
+- Action icons swapped to more descriptive ones: `folder_open` for View Folder (was `open_in_new`), `menu_book` for View Volume (was `open_in_new`), `remove` for Purge (was `delete`).
+- i18n: new keys `action.view_folder` ("View Folder") and `action.view_volume` ("View Volume") across all locales.
+
 ## 2026.12.12
 
 ### Dashboard (revert)

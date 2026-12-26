@@ -97,7 +97,9 @@
         "upload_camera": "Cargar de Cámara",
         "upload_file": "Subir archivo",
         "view": "Vista",
-        "view_details": "Ver Detalles"
+        "view_details": "Ver Detalles",
+        "view_folder": "Ver carpeta",
+        "view_volume": "Ver volúmenes"
     },
     "app": {
         "title": "Servidor de Medios Limitados"

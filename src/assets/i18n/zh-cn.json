@@ -97,7 +97,9 @@
         "upload_camera": "从相机上传",
         "upload_file": "上传文件",
         "view": "查看",
-        "view_details": "查看详情"
+        "view_details": "查看详情",
+        "view_folder": "查看文件夹",
+        "view_volume": "查看卷册"
     },
     "app": {
         "title": "受限媒体服务器"

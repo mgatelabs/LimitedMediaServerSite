@@ -97,7 +97,9 @@
         "upload_camera": "Upload from Camera",
         "upload_file": "Upload File",
         "view": "View",
-        "view_details": "View Details"
+        "view_details": "View Details",
+        "view_folder": "View Folder",
+        "view_volume": "View Volume"
     },
     "app": {
         "title": "Limited Media Server"

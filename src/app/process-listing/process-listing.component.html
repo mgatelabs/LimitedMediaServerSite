@@ -199,21 +199,24 @@
                             <mat-icon>info</mat-icon>
                         </button>
 
-                        @if (item.folder_id && canMedia) {
-                        <button title="{{ t('action.view') }}" (click)="openInPopup(['/a-media', 'browse', item.folder_id], $event)">
-                            <mat-icon>open_in_new</mat-icon>
+                        @if (canMedia) {
+                        <button title="{{ t('action.view_folder') }}" [disabled]="!item.folder_id"
+                            (click)="openInPopup(['/a-media', 'browse', item.folder_id], $event)">
+                            <mat-icon>folder_open</mat-icon>
                         </button>
                         }
 
-                        @if (item.book_id && canBook) {
-                        <button title="{{ t('form.chapter_listing') }}" (click)="openInPopup(['/a-volume', 'book', item.book_id], $event)">
-                            <mat-icon>open_in_new</mat-icon>
+                        @if (canBook) {
+                        <button title="{{ t('action.view_volume') }}" [disabled]="!item.book_id"
+                            (click)="openInPopup(['/a-volume', 'book', item.book_id], $event)">
+                            <mat-icon>menu_book</mat-icon>
                         </button>
                         }
 
-                        @if (canManage && (item.finished || item.waiting)) {
-                        <button title="{{ t('action.purge_task') }}" (click)="purgeTask(item.id, $event)" class="action-danger">
-                            <mat-icon>delete</mat-icon>
+                        @if (canManage) {
+                        <button title="{{ t('action.purge_task') }}" [disabled]="!(item.finished || item.waiting)"
+                            (click)="purgeTask(item.id, $event)" class="action-danger">
+                            <mat-icon>remove</mat-icon>
                         </button>
                         }
 

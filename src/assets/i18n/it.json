@@ -97,7 +97,9 @@
         "upload_camera": "Carica dalla fotocamera",
         "upload_file": "Carica file",
         "view": "Visualizza",
-        "view_details": "Visualizza dettagli"
+        "view_details": "Visualizza dettagli",
+        "view_folder": "Visualizza cartella",
+        "view_volume": "Visualizza volumi"
     },
     "app": {
         "title": "Server multimediale limitato"

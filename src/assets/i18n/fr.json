@@ -97,7 +97,9 @@
         "upload_camera": "Télécharger depuis la caméra",
         "upload_file": "Téléverser un fichier",
         "view": "vue",
-        "view_details": "Vues détaillées"
+        "view_details": "Vues détaillées",
+        "view_folder": "Voir le dossier",
+        "view_volume": "Voir les tomes"
     },
     "app": {
         "title": "Serveur de médias limité"

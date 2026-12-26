@@ -97,7 +97,9 @@
         "upload_camera": "Upload von der Kamera",
         "upload_file": "Datei hochladen",
         "view": "Anblick",
-        "view_details": "Details ansehen"
+        "view_details": "Details ansehen",
+        "view_folder": "Ordner anzeigen",
+        "view_volume": "Bände anzeigen"
     },
     "app": {
         "title": "Gebundene Medienserver"

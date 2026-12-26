@@ -1,5 +1,9 @@
 # Limited Media Server (Site) — Release Notes
 
+## 2026.12.26
+
+1. **Clearer process task actions** — the View Folder, View Volume and Purge buttons in the process listing are now always visible with clearer icons; unavailable actions are shown disabled instead of disappearing.
+
 ## 2026.12.12
 
 1. **Session widget restored** — the session widget (time remaining + Renew Session) is back on the dashboard. Its removal in the previous build was an unintended bad merge.
